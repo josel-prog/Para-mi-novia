@@ -1,0 +1,137 @@
+.chat-container {
+  max-width: 600px;
+  margin: auto;
+  background: #fff0f6;
+  border-radius: 16px;
+  padding: 25px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  font-family: 'Segoe UI', sans-serif;
+  position: relative;
+  animation: fadeIn 0.6s ease;
+}
+
+.chat-container h2 {
+  text-align: center;
+  color: #d63384;
+  margin-bottom: 15px;
+}
+
+.chat-box {
+  height: 300px;
+  overflow-y: auto;
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  border: 1px solid #f3d6e4;
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  scroll-behavior: smooth;
+}
+
+.message {
+  padding: 10px 14px;
+  border-radius: 12px;
+  max-width: 75%;
+  animation: popIn 0.3s ease;
+}
+
+.user {
+  background-color: #ffe3ec;
+  align-self: flex-start;
+}
+
+.bot {
+  background-color: #e2f0ff;
+  align-self: flex-end;
+}
+
+.chat-controls {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+.chat-controls button {
+  padding: 10px 20px;
+  background: #d63384;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s, background 0.2s;
+}
+
+.chat-controls button:hover {
+  background: #c2185b;
+  transform: scale(1.05);
+}
+
+.question-panel {
+  position: fixed;
+  right: 0;
+  top: 0;
+  width: 300px;
+  height: 100%;
+  background: #fff0f6;
+  box-shadow: -4px 0 12px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  z-index: 1000;
+  overflow-y: auto;
+  transition: transform 0.3s ease;
+}
+
+.question-panel.hidden {
+  display: none !important;
+}
+
+.question-panel h3 {
+  color: #d63384;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.question-panel ul {
+  list-style: none;
+  padding: 0;
+}
+
+.question-panel ul li {
+  margin-bottom: 10px;
+}
+
+.question-panel button {
+  width: 100%;
+  padding: 10px;
+  background: #d63384;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.question-panel button:hover {
+  background: #c2185b;
+}
+
+.close-btn {
+  background: none;
+  color: #c2185b;
+  font-size: 20px;
+  float: right;
+  border: none;
+  cursor: pointer;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes popIn {
+  0%   { transform: scale(0.9); opacity: 0; }
+  100% { transform: scale(1); opacity: 1; }
+}

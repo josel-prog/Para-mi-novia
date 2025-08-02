@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mi niña hermosa 💖</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <button id="menu-toggle" onclick="toggleSidebar()">☰</button>
+    <div id="dashboard" class="container">
+        <aside class="sidebar">
+            <h2>Para mi niña 💝</h2>
+            <nav>
+                <!-- ... lo de antes sigue igual ... -->
+                <ul>
+                    <li><a href="#" onclick="loadSection('chat')">💬 Chat conmigo</a></li>
+                    <li><a href="#" onclick="loadSection('historia')">📘 Nuestra historia</a></li>
+                    <li><a href="#" onclick="loadSection('sopa')">🔠 Sopa de letras</a></li>
+                    <li><a href="#" onclick="loadSection('galeria')">🖼️ Galería</a></li>
+                    <li><a href="#" onclick="loadSection('final')">💖 Final especial</a></li>
+                </ul>
+                <a href="#" class="sidebar-link btn-inicio" onclick="window.location.reload()">🏠 Inicio</a>
+            </nav>
+            <div style="margin-top:32px; text-align:center;">
+                <div style="font-size:1em; color:#fff; margin-bottom:8px; font-family:'Segoe Script','Quicksand',cursive;">Música para ti 🎶</div>
+                <div style="border-radius:14px; overflow:hidden; box-shadow:0 2px 12px rgba(255,182,193,0.18);">
+                    <iframe id="yt-player" width="220" height="125" style="border:0;" src="https://www.youtube.com/embed/5-rbSNzU_b8?autoplay=0&controls=1&loop=1" title="YouTube music" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+                </div>
+                <ul id="song-list" style="list-style:none; padding:0; margin:12px 0 0 0; text-align:left; font-size:0.98em; max-height:160px; overflow-y:auto; border-radius:8px; background:rgba(255,255,255,0.07); scrollbar-width:thin;">
+                    <li><a href="#" onclick="changeSong('5-rbSNzU_b8', this); return false;">Sunsetz</a></li>
+                    <li><a href="#" onclick="changeSong('JstM-q4-DIM', this); return false;">Falling in Love</a></li>
+                    <li><a href="#" onclick="changeSong('_nbTztJARrg', this); return false;">Heavenly</a></li>
+                    <li><a href="#" onclick="changeSong('F87BHsmjFBw', this); return false;">Sweet</a></li>
+                    <li><a href="#" onclick="changeSong('hh1WeQxfCX0', this); return false;">Can i call You tonight?</a></li>
+                    <li><a href="#" onclick="changeSong('Fa36CaBfONo', this); return false;">Niña Bonita</a></li>
+                    <li><a href="#" onclick="changeSong('6tpTJIkbRTA', this); return false;">Abrazado a ti</a></li>
+                    <li><a href="#" onclick="changeSong('8sY9Cf4HNfY', this); return false;">Es Que Yo Te Quiero A Ti </a></li>
+                    <li><a href="#" onclick="changeSong('hrZbRE8HCII', this); return false;">Amor </a></li>
+                    <li><a href="#" onclick="changeSong('oadhHk2xs6c', this); return false;">Wicked Game </a></li>
+                    <!-- Agrega más canciones aquí -->
+                </ul>
+                <style>
+                #song-list a.song-active {
+                    background: linear-gradient(90deg, #ffb6d5 70%, #ff6f91 100%);
+                    color: #fff !important;
+                    font-weight: bold;
+                    border-radius: 12px;
+                    display: block;
+                    margin: 2px 0;
+                    box-shadow: 0 2px 8px rgba(255, 182, 193, 0.10);
+                    transition: background 0.2s, color 0.2s;
+                }
+                #song-list a {
+                    color: #e06a8a;
+                    text-decoration: none;
+                    padding: 6px 12px;
+                    display: block;
+                    border-radius: 10px;
+                    transition: color 0.2s;
+                }
+                #song-list a:hover {
+                    background: rgba(255,255,255,0.13);
+                    color: #ffb6d5;
+                }
+                </style>
+                <script>
+                let songTimeout;
+                function changeSong(videoId, el) {
+                    var player = document.getElementById('yt-player');
+                    player.src = `https://www.youtube.com/embed/${videoId}?autoplay=1&controls=1&loop=1`;
+                    // Highlight selected temporalmente
+                    var links = document.querySelectorAll('#song-list a');
+                    links.forEach(a => a.classList.remove('song-active'));
+                    if (el) {
+                        el.classList.add('song-active');
+                        if (songTimeout) clearTimeout(songTimeout);
+                        songTimeout = setTimeout(() => {
+                            el.classList.remove('song-active');
+                        }, 2000);
+                    }
+                }
+                // No resalta ninguna canción al cargar
+                document.addEventListener('DOMContentLoaded', function() {
+                  // No resaltar por defecto
+                });
+                </script>
+            </div>
+        </aside>
+        <main class="content">
+            <div class="emoji-bg"></div>
+            <h1>Bienvenida mi niña hermosa 💕</h1>
+            <p>Explora cada sección con tu corazoncito... hay algo muy especial al final ✨</p>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

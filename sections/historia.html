@@ -1,0 +1,93 @@
+<div class="romantic-timeline">
+  <h2 class="timeline-title">Nuestra Historia 💖</h2>
+  <div class="timeline-line"></div>
+  <button class="timeline-arrow left" onclick="scrollTimeline('left')">&#8592;</button>
+  <button class="timeline-arrow right" onclick="scrollTimeline('right')">&#8594;</button>
+  <div class="timeline-event" style="left:5%;">
+    <div class="event-icon">🌸</div>
+    <div class="event-card">
+      <div class="event-title">Nos conocimos</div>
+      <div class="event-desc">Este día te conocí en ese juego de Roblox en Salón de fiestas no tenías idea pero desde
+        ese instante algo dentro de mí cambió, sin buscarlo, apareciste tú mi niña y desde ahí todo empezó a tener más
+        sentido.</div>
+    </div>
+    <div class="event-dot"></div>
+    <div class="event-date">27/08/2024</div>
+  </div>
+  <div class="timeline-event" style="left:22%;">
+    <div class="event-icon">💬</div>
+    <div class="event-card">
+      <div class="event-title">Primer mensaje</div>
+      <div class="event-desc">El primer mensaje fue mio con un Jalouuuuuu, este dia en especial fue el comienzo de
+        nuestra historia aunque al principio no hablábamos seguidos cada dia fue siendo importante para mi, cada
+        palabra, cada risa contigo era especial te volviste parte de mi rutina de mis pensamientos, y aunque no te lo
+        decía ya empezaba a sentir algo fuerte por ti.</div>
+    </div>
+    <div class="event-dot"></div>
+    <div class="event-date">28/08/2024</div>
+  </div>
+  <div class="timeline-event" style="left:39%;">
+    <div class="event-icon">💖</div>
+    <div class="event-card">
+      <div class="event-title">Tu cumpleaños</div>
+      <div class="event-desc">Ese día supe que eras aún más especial, aunque no pude darte un regalo como quería, te
+        dije cosas desde mi corazón, ese día se volvió más importante para mí que mi propio cumpleaños porque tú lo eres
+        más.</div>
+    </div>
+    <div class="event-dot"></div>
+    <div class="event-date">20/09/2024</div>
+  </div>
+  <div class="timeline-event" style="left:56%;">
+    <div class="event-icon">💔</div>
+    <div class="event-card">
+      <div class="event-title">Los errores y el dolor</div>
+      <div class="event-desc">La parte más dura cometí errores y terminé perdiéndote, esos días me marcaron pero también
+        me hicieron despertar, cambié no por obligación sino por convicción, porque no quería seguir siendo la misma
+        persona patética.</div>
+    </div>
+    <div class="event-dot"></div>
+    <div class="event-date">17/12/2024 & 18/12/2024</div>
+  </div>
+  <div class="timeline-event" style="left:73%;">
+    <div class="event-icon">💕</div>
+    <div class="event-card">
+      <div class="event-title">Reconexión y Valor</div>
+      <div class="event-desc">Tuve miedo pero también el valor de volver a buscarte, por fin te dije lo que tanto callé
+        “Mi niña, Mi novia, Mi amor”, 3 palabras que me guardé por miedo, pero que siempre quise decirte, gracias por
+        escucharme por estar otra vez mi niña.</div>
+    </div>
+    <div class="event-dot"></div>
+    <div class="event-date">01/04/2025</div>
+  </div>
+  <div class="timeline-event" style="left:90%;">
+    <div class="event-icon">🌈</div>
+    <div class="event-card">
+      <div class="event-title">Nuestro presente</div>
+      <div class="event-desc">Mi niña hermosa después de todo lo que hemos pasado seguimos aquí, no ha sido fácil pero
+        te tengo y eso vale más que todo, hoy quiero que esta página este detalle, esta carta, te digan cuánto te amo y
+        que no me pienso rendir por ti.</div>
+    </div>
+    <div class="event-dot"></div>
+    <div class="event-date">Hoy 01/08/2025</div>
+  </div>
+</div>
+<script>
+  function revealTimelineEvents() {
+    document.querySelectorAll('.timeline-event').forEach(event => {
+      const rect = event.getBoundingClientRect();
+      if (rect.top < window.innerHeight - 40) {
+        event.classList.add('visible');
+      }
+    });
+  }
+
+  function scrollTimeline(direction) {
+    const timeline = document.querySelector('.romantic-timeline');
+    const scrollAmount = direction === 'left' ? -100 : 100;
+    timeline.scrollBy({ left: scrollAmount, behavior: 'smooth' });
+  }
+
+  window.addEventListener('scroll', revealTimelineEvents);
+  window.addEventListener('resize', revealTimelineEvents);
+  window.addEventListener('DOMContentLoaded', revealTimelineEvents);
+</script>

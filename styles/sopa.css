@@ -1,0 +1,181 @@
+/* Progreso y pantalla de felicitación */
+.sopa-progress {
+  text-align: right;
+  margin-bottom: 8px;
+  font-size: 1.1em;
+  color: #e75480;
+  font-family: 'Segoe Script', 'Quicksand', cursive, sans-serif;
+}
+.sopa-congrats {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(255,240,246,0.96);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.sopa-congrats-inner {
+  background: #fff0f6;
+  border-radius: 24px;
+  box-shadow: 0 4px 32px rgba(255, 182, 193, 0.18);
+  padding: 48px 32px;
+  text-align: center;
+  max-width: 350px;
+}
+.sopa-congrats h2 {
+  color: #e75480;
+  font-size: 2em;
+  margin-bottom: 12px;
+  font-family: 'Segoe Script', 'Quicksand', cursive, sans-serif;
+}
+.sopa-congrats p {
+  color: #d16d8c;
+  font-size: 1.1em;
+  margin-bottom: 18px;
+}
+.sopa-container {
+  max-width: 700px;
+  margin: 40px auto;
+  background: linear-gradient(120deg, rgba(255,240,246,0.55) 80%, rgba(255,227,237,0.35) 100%);
+  border-radius: 24px;
+  box-shadow: 0 4px 32px rgba(255, 182, 193, 0.10);
+  padding: 32px 18px 24px 18px;
+  position: relative;
+}
+.sopa-title {
+  text-align: center;
+  font-size: 2em;
+  color: #e75480;
+  font-family: 'Segoe Script', 'Quicksand', cursive, sans-serif;
+  margin-bottom: 18px;
+  text-shadow: 0 2px 8px rgba(255, 182, 193, 0.10);
+}
+.sopa-board {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin: 0 auto 24px auto;
+  background: rgba(255,255,255,0.35);
+  border-radius: 18px;
+  box-shadow: 0 2px 12px rgba(255, 182, 193, 0.10);
+  padding: 12px;
+  width: fit-content;
+  user-select: none;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+}
+.sopa-row {
+  display: flex;
+  gap: 2px;
+}
+.sopa-cell {
+  width: 32px;
+  height: 32px;
+  background: rgba(255,227,237,0.45);
+  color: #e75480;
+  font-size: 1.2em;
+  font-family: 'Segoe UI', 'Quicksand', cursive, sans-serif;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(255, 182, 193, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s, transform 0.2s;
+}
+.sopa-cell.sopa-selected {
+  background: #ffb6d5;
+  color: #fff;
+  transform: scale(1.08);
+}
+.sopa-cell.sopa-found {
+  background: #e75480;
+  color: #fff;
+  box-shadow: 0 2px 8px rgba(255, 111, 145, 0.18);
+}
+.sopa-words {
+  margin: 18px 0 0 0;
+  text-align: center;
+}
+.sopa-words h3 {
+  color: #e75480;
+  font-size: 1.1em;
+  margin-bottom: 8px;
+}
+.sopa-words ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+}
+.sopa-words li {
+  background: #ffe3ed;
+  color: #e75480;
+  border-radius: 12px;
+  padding: 6px 18px;
+  font-size: 1em;
+  font-family: 'Segoe UI', 'Quicksand', cursive, sans-serif;
+  box-shadow: 0 1px 4px rgba(255, 182, 193, 0.08);
+  transition: background 0.2s, color 0.2s;
+}
+.sopa-word-found {
+  background: #e75480 !important;
+  color: #fff !important;
+}
+.sopa-reward {
+  text-align: center;
+  margin-top: 32px;
+  background: #fff0f6;
+  border-radius: 18px;
+  box-shadow: 0 2px 12px rgba(255, 182, 193, 0.10);
+  padding: 24px 12px;
+}
+.sopa-btn {
+  background: #ff6f91;
+  color: #fff;
+  border: none;
+  border-radius: 18px;
+  padding: 12px 28px;
+  font-size: 1.1em;
+  margin: 12px 8px 0 8px;
+  cursor: pointer;
+  font-family: 'Segoe UI', 'Quicksand', cursive, sans-serif;
+  box-shadow: 0 2px 8px rgba(255, 182, 193, 0.12);
+  transition: background 0.3s, box-shadow 0.3s, transform 0.2s;
+}
+.sopa-btn:hover {
+  background: #fff;
+  color: #ff6f91;
+  box-shadow: 0 4px 16px rgba(255, 111, 145, 0.18);
+  transform: scale(1.05);
+}
+@media (max-width: 600px) {
+  .sopa-container {
+    max-width: 98vw;
+    padding: 12px 2vw 12px 2vw;
+  }
+  .sopa-board {
+    padding: 6px;
+  }
+  .sopa-cell {
+    width: 24px;
+    height: 24px;
+    font-size: 1em;
+  }
+  .sopa-words ul {
+    gap: 6px;
+  }
+  .sopa-words li {
+    padding: 4px 10px;
+    font-size: 0.95em;
+  }
+  .sopa-btn {
+    padding: 8px 16px;
+    font-size: 1em;
+  }
+}

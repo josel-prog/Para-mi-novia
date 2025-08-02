@@ -1,0 +1,32 @@
+<div class="chat-container">
+  <h2>Charlemos, mi amor 💌</h2>
+
+  <div id="chat-box" class="chat-box"></div>
+
+  <div class="chat-controls">
+    <button onclick="toggleQuestions()">🌸 Preguntas</button>
+    <button onclick="sendRandomMessage()">Al azar 💫</button>
+  </div>
+
+  <!-- Panel lateral de preguntas -->
+  <div id="question-panel" class="question-panel hidden">
+    <button class="close-btn" onclick="toggleQuestions()">✖</button>
+    <h3>Preguntas para ti 💖</h3>
+    <ul>
+      <li><button onclick="sendMessage('¿Qué piensas de mí?')">¿Qué piensas de mí?</button></li>
+      <li><button onclick="sendMessage('¿Cuál fue tu momento favorito conmigo?')">¿Cuál fue tu momento favorito conmigo?</button></li>
+      <li><button onclick="sendMessage('Dime algo bonito')">Dime algo bonito</button></li>
+      <li><button onclick="sendMessage('¿Qué te hace sonreír de mí?')">¿Qué te hace sonreír de mí?</button></li>
+      <li><button onclick="sendMessage('¿Por qué me amas?')">¿Por qué me amas?</button></li>
+      <li><button onclick="sendMessage('¿Qué fue lo primero que te gustó de mí?')">¿Qué fue lo primero que te gustó de mí?</button></li>
+      <li><button onclick="sendMessage('¿Qué harías si estuviéramos juntos ahora?')">¿Qué harías si estuviéramos juntos ahora?</button></li>
+      <li><button onclick="sendMessage('¿Qué sientes cuando piensas en mí?')">¿Qué sientes cuando piensas en mí?</button></li>
+      <li><button onclick="sendMessage('¿Alguna vez te he hecho falta?')">¿Alguna vez te he hecho falta?</button></li>
+      <li><button onclick="sendMessage('¿Cómo sería nuestra cita perfecta?')">¿Cómo sería nuestra cita perfecta?</button></li>
+      <li><button onclick="sendMessage('¿Te imaginas un futuro conmigo?')">¿Te imaginas un futuro conmigo?</button></li>
+      <li><button onclick="sendMessage('¿Qué harías si estuvieras enojada conmigo?')">¿Qué harías si estuvieras enojada conmigo?</button></li>
+      <li><button onclick="sendMessage('¿Qué frase resume lo que siento por ti?')">¿Qué frase resume lo que siento por ti?</button></li>
+      <!-- Puedes agregar más aquí si quieres -->
+    </ul>
+  </div>
+</div>
